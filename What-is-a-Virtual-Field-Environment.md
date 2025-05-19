@@ -8,4 +8,4 @@ A Virtual Field Environment (VFE) simulates real-world exploration using 360° p
 - Museum or historical tours
 - Remote or hybrid classrooms
 
-VFEs empower students to exploree nvironments at their own pace, reinforcing curiosity-driven learning.
+VFEs empower students to explore environments at their own pace, reinforcing curiosity-driven learning.
