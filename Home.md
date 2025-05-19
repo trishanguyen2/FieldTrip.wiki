@@ -3,7 +3,7 @@ Welcome to the FieldTrip wiki!
 
 ## Wiki Sections
 
-- [What is a VFE?](./What-is-a-VFE)
+- [What is a Virtual Field Environment?](./What-is-a-Virtual-Field-Environment?)
 - [Getting Started](./Getting-Started)
 - [Creating a VFE](./Creating-a-VFE)
 - [Working with Hotspots](./Working-with-Hotspots)
