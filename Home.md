@@ -11,6 +11,6 @@ Welcome to the FieldTrip wiki!
 - [Use in Education](./Use-in-Education)
 - [Technical Overview](./Technical-Overview)
 - [Troubleshooting & FAQ](./Troubleshooting-and-FAQ)
-- [Future Features](./Future-Features)
+- [Future Improvements](./Future-Improvements)
 
 > For a live demo, visit: [https://virtual-field-environments-lilac.vercel.app/](https://virtual-field-environments-lilac.vercel.app/)
