@@ -1,0 +1,35 @@
+This page outlines features that are currently under development, considered for future implementation, or were blocked due to technical constraints. These reflect both sponsor requests and internal team ideas to expand or improve the Field Trip application.
+
+---
+
+## Blocked: Drag-and-Drop Hotspot Placement
+**Status:** Blocked  
+**Reason:**  
+While the drag-and-drop animation and UX functionality were successfully implemented, technical limitations within the `PhotosphereViewer` library prevent retrieving pitch/yaw coordinates outside of a direct click event inside the viewer element. Additionally, the viewer itself cannot be programmatically updated with external drag-and-drop actions.
+
+**Impact:**  
+There is currently no viable way to hook up a custom drag-and-drop system to interact with the internal coordinate system of the 3D viewer without rewriting the library itself.
+
+The latest version of this feature can be viewed on this branch: https://github.com/trishanguyen2/FieldTrip/tree/Dan-Hotspot-Branch
+
+---
+
+## Upcoming / Wishlist Features
+
+### Gamification and Achievement System
+- Create unlockable rewards for actions like visiting every scene, viewing all hotspots in a photosphere, scoring 100% on all quizzes, and completing a quiz under a time limit. 
+- Leaderboard that shows rank of students by overall score. 
+- Experience points for actions like viewing content and completing quizzes
+- Session recap shown after completing a VFE (Including scenes visited, score summary, missed hotspots) 
+
+### In-Place Hotspot Editing
+Allow users to click an existing hotspot within the viewer and directly edit its metadata, content, or icon.
+
+### Quiz Hotspot
+Support an internal scoring system for quiz hotspots, saving user answers to evaluate performance.
+
+### Hotspot Sidebar Enhancements
+Support filtering by content type (e.g., show only videos)
+
+### Multi-Hotspot Creation Mode
+Batch create multiple hotspots at once within a single photosphere with simplified setup options.
