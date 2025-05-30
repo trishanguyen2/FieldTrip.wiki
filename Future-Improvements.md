@@ -22,6 +22,11 @@ The latest version of this feature can be viewed on this branch: https://github.
 - Experience points for actions like viewing content and completing quizzes
 - Session recap shown after completing a VFE (Including scenes visited, score summary, missed hotspots) 
 
+### Custom Themes
+Support different themes for different education levels. 
+
+### Multi-User Collaboration
+Allow multiple users to edit the same VFE simultaneously and interact with each other in a shared environment. 
 ### Quiz Hotspot
 Support an internal scoring system for quiz hotspots, saving user answers to evaluate performance.
 
