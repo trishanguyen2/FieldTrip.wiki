@@ -22,9 +22,6 @@ The latest version of this feature can be viewed on this branch: https://github.
 - Experience points for actions like viewing content and completing quizzes
 - Session recap shown after completing a VFE (Including scenes visited, score summary, missed hotspots) 
 
-### In-Place Hotspot Editing
-Allow users to click an existing hotspot within the viewer and directly edit its metadata, content, or icon.
-
 ### Quiz Hotspot
 Support an internal scoring system for quiz hotspots, saving user answers to evaluate performance.
 
