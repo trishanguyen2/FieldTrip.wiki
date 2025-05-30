@@ -2,7 +2,7 @@ This page outlines features that are currently under development, considered for
 
 ---
 
-## Blocked: Click and Drop Hotspot Placement
+## Blocked: Click and Drag Hotspot Placement
 **Status:** Blocked  
 **Reason:**  
 While the click-and-drag animation and UX functionality were successfully implemented, technical limitations within the `PhotosphereViewer` library prevent retrieving pitch/yaw coordinates outside of a direct click event inside the viewer element. Additionally, the viewer itself cannot be programmatically updated with external click-and-drag actions.
