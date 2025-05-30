@@ -13,4 +13,4 @@ Welcome to the FieldTrip wiki!
 - [Troubleshooting & FAQ](./Troubleshooting-and-FAQ)
 - [Future Improvements](./Future-Improvements)
 
-> For a live demo, visit: [https://virtual-field-environments-lilac.vercel.app/](https://virtual-field-environments-lilac.vercel.app/)
+> For a live demo, visit: [https://field-trip.vercel.app](https:field-trip.vercel.app)
