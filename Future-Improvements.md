@@ -30,3 +30,6 @@ Support filtering by content type (e.g., show only videos)
 
 ### Multi-Hotspot Creation Mode
 Batch create multiple hotspots at once within a single photosphere with simplified setup options.
+
+### Default Scene
+Support a way for creators to set a photosphere as the default. This will help guide the learning experience and ensures consistency across classroom use. 
