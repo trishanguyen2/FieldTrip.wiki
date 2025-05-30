@@ -2,13 +2,13 @@ This page outlines features that are currently under development, considered for
 
 ---
 
-## Blocked: Drag-and-Drop Hotspot Placement
+## Blocked: Click and Drop Hotspot Placement
 **Status:** Blocked  
 **Reason:**  
-While the drag-and-drop animation and UX functionality were successfully implemented, technical limitations within the `PhotosphereViewer` library prevent retrieving pitch/yaw coordinates outside of a direct click event inside the viewer element. Additionally, the viewer itself cannot be programmatically updated with external drag-and-drop actions.
+While the click-and-drag animation and UX functionality were successfully implemented, technical limitations within the `PhotosphereViewer` library prevent retrieving pitch/yaw coordinates outside of a direct click event inside the viewer element. Additionally, the viewer itself cannot be programmatically updated with external click-and-drag actions.
 
 **Impact:**  
-There is currently no viable way to hook up a custom drag-and-drop system to interact with the internal coordinate system of the 3D viewer without rewriting the library itself.
+There is currently no viable way to hook up a custom click-and-drag system to interact with the internal coordinate system of the 3D viewer without rewriting the library itself.
 
 The latest version of this feature can be viewed on this branch: https://github.com/trishanguyen2/FieldTrip/tree/Dan-Hotspot-Branch
 
