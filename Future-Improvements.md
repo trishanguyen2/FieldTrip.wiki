@@ -27,11 +27,14 @@ Support different themes for different education levels.
 
 ### Multi-User Collaboration
 Allow multiple users to edit the same VFE simultaneously and interact with each other in a shared environment. 
+
 ### Quiz Hotspot
 Support an internal scoring system for quiz hotspots, saving user answers to evaluate performance.
 
 ### Hotspot Sidebar Enhancements
 Support filtering by content type (e.g., show only videos)
+
+Rename the Sidebar for clarity, since the sidebar shows all of the scenes (including the time step scenes) along with the hotspots in them. 
 
 ### Multi-Hotspot Creation Mode
 Batch create multiple hotspots at once within a single photosphere with simplified setup options.
