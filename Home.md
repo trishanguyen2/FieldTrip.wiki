@@ -12,6 +12,6 @@ Welcome to the FieldTrip wiki!
 - [Technical Overview](./Technical-Overview)
 - [Troubleshooting & FAQ](./Troubleshooting-and-FAQ)
 - [Future Improvements](./Future-Improvements)
-- [Known Issues](./Known-Issues)
+- [Known Issues](./Bug-Inbox)
 
 > For a live demo, visit: https:field-trip.vercel.app
