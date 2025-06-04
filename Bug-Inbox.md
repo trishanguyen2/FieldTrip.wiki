@@ -55,3 +55,7 @@ Future teams should standardize the logic for what appears in the scene selector
 - Either show all time-stepped photospheres consistently, or
 - Filter them all out and manage time-step navigation via a separate UI mechanism
 
+### Loading custom point totals
+
+There is a bug where, upon loading a VFE with gamification enabled and a custom point totals set, the VFE will use the custom point gain value but the default max point value.  Issue is easily resolved by reloading the page, at which point the correct max point values will be used, however the user will not necessarily know this.  
+
